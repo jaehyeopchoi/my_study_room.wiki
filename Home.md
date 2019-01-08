@@ -9,3 +9,5 @@
 
 * [딥러닝이란?](https://github.com/jaehyeopchoi/my_strudy_room/wiki/%EB%94%A5%EB%9F%AC%EB%8B%9D%EC%9D%B4%EB%9E%80%3F)
 * [Linear regression](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression)
+
+  * [code분석](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression_code%EB%B6%84%EC%84%9D)
