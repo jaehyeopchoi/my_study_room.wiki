@@ -38,6 +38,24 @@ cost는 Hypothesis에서 실제 값 y를 빼준 데이터들을 모아 평균을
 
 목표가 됩니다.
 
+그럼 컴퓨터는 어떤 방법을 통해 자동으로 cost를 줄여나갈까?
+
+여기서 중요한 함수 tf.train.GradientDescentOptimizer가 나오게 됩니다. 이 함수는 
+
+gardient descent알고리즘으로써 해석 그대로 경사타고 내려오기입니다.
+
+W를 수정해 나갈 때 cost를 사용하게 되는데 가장 적합한 W를 찾기 위해 learning_rate라는 것을
+
+임의의로 설정해 주고 W = W - (learning_rate)*cost미분값 을 해주어 
+
+cost를 minimize해가면서 조금씩 W를 수정해 나갑니다.
+
+이때 learning_rate가 너무 크면 overshooting되어 nan(Not A Number)이 되고
+
+너무 작으면 변화가 작아 적합한 W찾기가 힘드므로 적절한 learning_rate 설정이 필요합니다.
+
+
+
 [code분석page](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression_code%EB%B6%84%EC%84%9D)
 
 
