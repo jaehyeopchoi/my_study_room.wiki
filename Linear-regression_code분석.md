@@ -35,5 +35,34 @@ ________________________________________________________________________________
 
 ![11](https://user-images.githubusercontent.com/44466793/50814966-d0a77600-135e-11e9-8ba4-5d4a87cda3fd.PNG)
 
-Hypothesis = W*x + b로 설정하고 cost는 
+Hypothesis = W*x + b로 설정하고 cost는 아래 사진처럼 
+
+cost = tf.reduce_mean(tf.square(hypothesis - Y))으로 식을 세웁니다.
+
+여기서 tf.reduce_mean()함수는 평균을 내는 함수입니다.
+
+![11](https://user-images.githubusercontent.com/44466793/50815033-0cdad680-135f-11e9-90a8-5d88564c0b51.PNG)
+
+그런 다음 learning_rate=0.01로 하여 학습을 시켜 줍니다.
+
+![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
+
+
+________________________________________________________________________________________
+
+![11](https://user-images.githubusercontent.com/44466793/50815230-bc17ad80-135f-11e9-89c1-bc20ad97c126.PNG)
+
+마지막으로 결과를 확인할 차례입니다.
+
+그래프를 실행하기 위해 먼저 tf.Session을 실행한 다음 변수들을 초기화하기 위해
+
+sess.run(tf.global_variables_initializer())을 통해 초기화를 시켜줍니다.
+
+그런 다음 X_data와 y_data를 받아 6000번 학습을 시켜 cost를 줄여나갑니다.
+
+학습시킨 W,b와 cost를 print해주게 되면 아래와 같은 결과값을 얻을 수 있습니다.
+
+![11](https://user-images.githubusercontent.com/44466793/50815516-c8e8d100-1360-11e9-8c98-ad2e4fc13a61.PNG)
+ 
+
 
