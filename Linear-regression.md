@@ -34,9 +34,10 @@ cost는 Hypothesis에서 실제 값 y를 빼준 데이터들을 모아 평균을
 
 (데이터들이 +,-값이 둘다 나오기 때문에 제곱을 해주었습니다.)
 
-결과적으로 cost를 가장 작게 만드는 W와 b를 구하는 것이 머신러닝(Linear Regression모델)의 
 
-목표가 됩니다.
+
+![b](https://user-images.githubusercontent.com/44466793/50813730-ace23100-135a-11e9-9cef-0cd9acbc3264.PNG)
+
 
 그럼 컴퓨터는 어떤 방법을 통해 자동으로 cost를 줄여나갈까?
 
@@ -53,6 +54,12 @@ cost를 minimize해가면서 조금씩 W를 수정해 나갑니다.
 이때 learning_rate가 너무 크면 overshooting되어 nan(Not A Number)이 되고
 
 너무 작으면 변화가 작아 적합한 W찾기가 힘드므로 적절한 learning_rate 설정이 필요합니다.
+
+![b](https://user-images.githubusercontent.com/44466793/50813730-ace23100-135a-11e9-9cef-0cd9acbc3264.PNG)
+
+이 방법을 거치게 되면 결과적으로 cost를 가장 작게 만드는 W와 b를 구할 수 있게 될 것이고
+
+이는 머신러닝(Linear Regression모델)의 목표가 됩니다.
 
 
 
