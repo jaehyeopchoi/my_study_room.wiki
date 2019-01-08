@@ -38,7 +38,8 @@ cost는 Hypothesis에서 실제 값 y를 빼준 데이터들을 모아 평균을
 
 목표가 됩니다.
 
-Linear regression코드 파헤치기
+[code분석page](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression_code%EB%B6%84%EC%84%9D)
+
 
 
 
