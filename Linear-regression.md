@@ -34,8 +34,11 @@ cost는 Hypothesis에서 실제 값 y를 빼준 데이터들을 모아 평균을
 
 (데이터들이 +,-값이 둘다 나오기 때문에 제곱을 해주었습니다.)
 
-결과적으로 cost를 가장 작게 만드는 W와 b를 구하는 것이 머신러닝(Linear Regression모델)의 목표가 됩니다.
+결과적으로 cost를 가장 작게 만드는 W와 b를 구하는 것이 머신러닝(Linear Regression모델)의 
 
+목표가 됩니다.
+
+Linear regression코드 파헤치기
 
 
 
