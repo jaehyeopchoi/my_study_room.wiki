@@ -2,7 +2,7 @@
 
 아직 배우는 중이라 틀린부분도 많고 주관이 많이 들어가 있을 수 있습니다.
 
-제가 공부할 wiki의 주제는 **deep learning**입니다.
+제가 공부할 wiki의 주제는 **Machine learning, deep learning**입니다.
 
 ***
 
