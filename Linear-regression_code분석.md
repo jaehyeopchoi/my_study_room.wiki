@@ -5,6 +5,8 @@
 
 ![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
 
+![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
+
 
 ________________________________________________________________________________________
 
@@ -30,6 +32,8 @@ W(weight)와 b(bias)를 임의의 수로 random하게 지정해 줍니다.
 
 ![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
 
+![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
+
 
 ________________________________________________________________________________________
 
@@ -44,6 +48,8 @@ cost = tf.reduce_mean(tf.square(hypothesis - Y))으로 식을 세웁니다.
 ![11](https://user-images.githubusercontent.com/44466793/50815033-0cdad680-135f-11e9-90a8-5d88564c0b51.PNG)
 
 그런 다음 learning_rate=0.01로 하여 학습을 시켜 줍니다.
+
+![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
 
 ![b](https://user-images.githubusercontent.com/44466793/50814488-31ce4a00-135d-11e9-8a11-a2fe5910bb3d.PNG)
 
