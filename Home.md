@@ -11,3 +11,4 @@
 * [Linear regression](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression)
 
   * [code분석](https://github.com/jaehyeopchoi/my_strudy_room/wiki/Linear-regression_code%EB%B6%84%EC%84%9D)
+* [CNN](https://github.com/jaehyeopchoi/my_strudy_room/wiki/CNN)
