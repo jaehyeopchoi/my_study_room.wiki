@@ -2,7 +2,9 @@ linear regression과 softmax regression을 공부하고
 
 처음으로 접하게 된 dataset입니다.
 
-MNIST 는 간단한 컴퓨터 비전 데이터 세트로, 아래와 같이 손으로 쓰여진 이미지들로 구성되어 있습니다.
+MNIST 는 간단한 컴퓨터 비전 데이터 세트로, 아래와 같이 
+
+손으로 쓰여진 이미지들로 구성되어 있습니다.
 
 ![a](https://user-images.githubusercontent.com/44466793/51072923-ac280280-16ac-11e9-9424-905399f4d731.PNG)
 
