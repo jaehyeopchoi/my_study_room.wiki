@@ -111,7 +111,7 @@ with tf.Session() as sess:
 
 
 ***
-MNIST with deep neural nets and dropout
+### MNIST with deep neural nets and dropout
 ~~~python
 import tensorflow as tf
 import random
