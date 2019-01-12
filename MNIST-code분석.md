@@ -197,4 +197,4 @@ print("Label: ", sess.run(tf.argmax(mnist.test.labels[r:r + 1], 1)))
 print("Prediction: ", sess.run(
     tf.argmax(hypothesis, 1), feed_dict={X: mnist.test.images[r:r + 1], keep_prob: 1}))
 ~~~
-neural net을 더 깊고 넓게 한다음 dropout을 이용하면 결국 accuracy가 98%가 되게 된다.
+neural net을 더 깊고 넓게 한다음 dropout을 이용하면 결국 accuracy가 98%가 되게 합니다.
