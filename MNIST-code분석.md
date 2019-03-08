@@ -45,7 +45,7 @@ with tf.Session() as sess:
 ~~~
 
 위의 코드는 먼저 가장 간단한 방법으로 softmax를 통해서 MNIST를 분석한 코드입니다.
-이를 통해 test를 해주면 약 88%가 나옵니다.
+이를 통해 test를 해주면 약 88%가 나옵니다.  
 ![a](https://user-images.githubusercontent.com/44466793/51072410-9b26c380-16a3-11e9-8689-20b987d7e803.PNG)
 
 ![b](https://user-images.githubusercontent.com/44466793/51072427-e7720380-16a3-11e9-8d61-eb262019cda0.PNG)
