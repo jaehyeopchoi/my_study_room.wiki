@@ -7,11 +7,9 @@ cv2.imshow('image', img)
 cv2.waitKey(3000) #3초동안 사진을 띄워놓음
 ~~~
 
-cv2.IMREAD_COLOR: 컬러 이미지로 로드함. 이미지의 투명한 부분은 모두 무시됨. 디폴트 플래그. 정수값은 1
-
-cv2.IMREAD_GRAYSCALE: 흑백 이미지로 로드함. 정수값은 0
-
-cv2.IMREAD_UNCHANGED: 알파채널(Alpha-channel)을 포함하여 이미지 그대로 로드함. 정수값은 -1
+cv2.IMREAD_COLOR: 컬러 이미지로 로드함. 이미지의 투명한 부분은 모두 무시됨. 디폴트 플래그. 정수값은 1  
+cv2.IMREAD_GRAYSCALE: 흑백 이미지로 로드함. 정수값은 0  
+cv2.IMREAD_UNCHANGED: 알파채널(Alpha-channel)을 포함하여 이미지 그대로 로드함. 정수값은 -1  
 
 
 ![b](https://user-images.githubusercontent.com/44466793/52687580-ecbdb900-2f95-11e9-99f7-90c61e78b84b.PNG)
