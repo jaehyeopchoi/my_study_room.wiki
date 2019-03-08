@@ -20,6 +20,6 @@ MNIST 는 간단한 컴퓨터 비전 데이터 세트로, 아래와 같이
 
 ![a](https://user-images.githubusercontent.com/44466793/51072943-05903180-16ad-11e9-84c7-0aab2abf9e77.PNG)
 
-나머지는 코드 분석에서 보도록 하겠습니다.
+
 
 [MNIST code 분석](https://github.com/jaehyeopchoi/my_strudy_room/wiki/MNIST-code%EB%B6%84%EC%84%9D)
