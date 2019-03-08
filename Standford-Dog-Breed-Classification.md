@@ -210,5 +210,5 @@ with tf.Session() as sess:
 
     print('Learning is finished!')
 ```
-![image](https://user-images.githubusercontent.com/44466793/54032719-bf130b00-41f5-11e9-83e1-148820915708.png)
+![image](https://user-images.githubusercontent.com/44466793/54032651-a0147900-41f5-11e9-9abc-a3e8f56b9898.png)
 ![image](https://user-images.githubusercontent.com/44466793/54032679-aacf0e00-41f5-11e9-847e-6649394fa643.png)
