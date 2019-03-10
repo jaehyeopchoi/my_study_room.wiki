@@ -210,5 +210,66 @@ with tf.Session() as sess:
 
     print('Learning is finished!')
 ```
+
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+
+
+>## Result
 ![image](https://user-images.githubusercontent.com/44466793/54032651-a0147900-41f5-11e9-9abc-a3e8f56b9898.png)
 ![image](https://user-images.githubusercontent.com/44466793/54032679-aacf0e00-41f5-11e9-847e-6649394fa643.png)
+
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+
+
+>## Discussion
+
+```python 
+with tf.Session() as sess:
+    sess.run(tf.global_variables_initializer())
+    softmax = sess.run(tf.nn.softmax(vggnet),feed_dict={x:x_test[:10],droprate: 1, is_training: False})
+
+x_test = x_test[:10]
+y_test = y_test[:10]
+
+for i in range(10):
+    test = softmax[i]
+    print(np.argsort(test)[-5:])
+    print(np.sort(test)[-5:])
+    print('label is ',y_test[i].argmax())
+    plt.figure()
+    plt.imshow(x_test[i])
+    plt.show()
+    y1_value = test
+    index = np.arange(120)
+    plt.bar(index, y1_value, align='center')
+    plt.xlabel('class')
+    plt.ylabel('probability')
+    plt.title('Dog classification softmax')
+    plt.xlim( -1, 120)
+    plt.ylim( 0, 0.2)
+    plt.show()
+    print('\n')
+```
+![image](https://user-images.githubusercontent.com/44466793/54082797-4a0f1500-435e-11e9-9ecb-3c737590542e.png)  
+test강아지는 Irish_water_spaniel이고  
+softmax 예측 1등인 label은 Irish_setter로 아래의 강아지이다  
+![image](https://user-images.githubusercontent.com/44466793/54082824-86db0c00-435e-11e9-9d28-a705993816d6.png)
+
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+
+![image](https://user-images.githubusercontent.com/44466793/54082834-aa9e5200-435e-11e9-80bf-47e019023400.png)  
+test강아지는 Papillon이고  
+softmax 예측 1등인 label은 Japanese_spaniel로 아래의 강아지이다  
+![image](https://user-images.githubusercontent.com/44466793/54082841-c6095d00-435e-11e9-9148-702ca7754750.png)  
+
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)
+
+![image](https://user-images.githubusercontent.com/44466793/54082853-e33e2b80-435e-11e9-8944-f2f226167e49.png)  
+99%의 확률 예측을 맞췄을 경우에도 2번째로 큰 softmax수치를 보면  
+아까 위에서 본 Irish_setter가 나와 두 강아지가 비슷함을 알 수 있으며  
+![b](https://user-images.githubusercontent.com/44466793/54031829-2e3b3000-41f3-11e9-9794-28d320b7b96e.PNG)  
+![image](https://user-images.githubusercontent.com/44466793/54082867-26000380-435f-11e9-9ef0-7e296a47bfdd.png)  
+위 그림은 예측 확률이 가장 낮은 5개의 class 중 하나인데  
+사람이 보기에도 유사성이 깊지 않다는 것을 확인할 수 있었습니다.
