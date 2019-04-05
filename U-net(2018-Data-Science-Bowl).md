@@ -1,4 +1,4 @@
-기본적은 U-net을 공부하고 이를 활용하기 위하여  
+기본적인 U-net을 공부하고 이를 활용하기 위하여  
 작년 Kaggle Competition이였던 2018 Data Science Bowl의  
 DataSet을 이용하여 model을 짜보았습니다.  
 
