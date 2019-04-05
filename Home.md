@@ -17,7 +17,7 @@
 * [CNN](https://github.com/jaehyeopchoi/my_strudy_room/wiki/CNN)
 
   * [Dog Breed Classification](https://github.com/jaehyeopchoi/my_study_room/wiki/Standford-Dog-Breed-Classification)
-
+  * [2018 Data Science Bowl(using U-net)](https://github.com/jaehyeopchoi/my_study_room/wiki/U-net(2018-Data-Science-Bowl))
 
 
 ***
