@@ -1,0 +1,24 @@
+---
+layout: post
+title:  "MNIST code"
+subtitle:   "MNIST code"
+categories: devlog
+tags: code
+comments: true
+---
+
+- backpropagation(역전파)에 대해 적어놓은 글입니다
+
+![b](https://user-images.githubusercontent.com/44466793/60757690-bd910c80-a048-11e9-8591-18e754a40510.PNG)  
+
+예전 머신러닝을 공부하기 시작했을 때 처음으로 신기하면서도    
+가장 매력적이었던 것은 **backpropagation**이었습니다.    
+input부터 output까지 쭉 계산을 통해 오는 것을 순전파이고 그것을 역으로 돌아가는 것을 역전파라 부릅니다.  
+또한 이는 네트워크 전체에 대해 반복적인 Chain rule을 적용하여 Gradient를 계산하는 방법입니다. 
+![b](https://user-images.githubusercontent.com/44466793/60757690-bd910c80-a048-11e9-8591-18e754a40510.PNG)  
+
+
+우리는 순전파를 통해 얻은 가중치를 역전파를 통해 업데이트 할 수 있습니다.
+
+![캡처](https://user-images.githubusercontent.com/44466793/60757746-6ccde380-a049-11e9-87f7-ca2e91a59669.PNG)
+먼저 간단하게 위와 같은 식을 통해서 서로간의 관계가 어떻게 되는지 확인할 수 있습니다.
