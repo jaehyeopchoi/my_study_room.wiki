@@ -26,8 +26,10 @@ input부터 output까지 쭉 계산을 통해 오는 것을 순전파이고 그�
 
 
 ***
+### Forward Part
 간단한 예시를 통해 backpropagation에 대해 알아보겠습니다.  
-![image](https://user-images.githubusercontent.com/44466793/60758524-b3740b80-a052-11e9-82a4-c8d0e4043c18.png)  
+![image](https://user-images.githubusercontent.com/44466793/60767402-837c4500-a0f2-11e9-8cc3-ec611c89b1d7.png)
+
 
 Error측정방식, learningrate, 가중치 업데이트방법과 activate function을 설정한 후  
 아래의 식을 풀어보도록 하겠습니다.  
@@ -39,12 +41,36 @@ Error측정방식, learningrate, 가중치 업데이트방법과 activate functi
 마찬가지로 **H2,y1,y2**에 대해서도 똑같이 계산할 수 있습니다.  
 ![image](https://user-images.githubusercontent.com/44466793/60758590-bcb1a800-a053-11e9-9c71-e8eb3d35d915.png)  
 ![KakaoTalk_20190707_011232120](https://user-images.githubusercontent.com/44466793/60758641-5c6f3600-a054-11e9-81e0-bef706955f37.jpg)  
+![bb](https://user-images.githubusercontent.com/44466793/60758552-21b8ce00-a053-11e9-8c4a-c4735b8b155e.PNG)   
+
+***
+
+### Backward Part
+
+![image](https://user-images.githubusercontent.com/44466793/60767435-22a13c80-a0f3-11e9-9eeb-434dc68afdc7.png)  
+- 여기에서 weight(가중치)를 업데이트 해줍니다.  
+**<consider w5>**  
+- 먼저 output으로부터 첫 번째 층에 위치한 w5를 먼저 역전파를 통해
+  업데이트 시켜보겠습니다.
+- Chain Rule을 통해 나누어서 계산을 할 수 있습니다.  
+- 구해진 값을 이용하여 위에서 정해둔 업데이트 방식을 통해   
+   w5를 새로운 값으로 업데이트합니다.  
+![image](https://user-images.githubusercontent.com/44466793/60767560-b293b600-a0f4-11e9-82b6-224d38a1a70c.png)  
+![image](https://user-images.githubusercontent.com/44466793/60767715-66e20c00-a0f6-11e9-8f0b-ceb465c3c816.png)  
+![image](https://user-images.githubusercontent.com/44466793/60767719-6ba6c000-a0f6-11e9-9a63-e83daafc8fba.png)
+
+![bb](https://user-images.githubusercontent.com/44466793/60758552-21b8ce00-a053-11e9-8c4a-c4735b8b155e.PNG)   
+
+***
+
+### Updating weight  
+![image](https://user-images.githubusercontent.com/44466793/60767773-3e0e4680-a0f7-11e9-8305-a7d23704479c.png)  
+- 같은 방법을 통해 w6 ~w8까지 업데이트 할 수 있습니다.  
+**new update weight**  
+![image](https://user-images.githubusercontent.com/44466793/60767802-ecb28700-a0f7-11e9-8864-6e1e3979802b.png)
 
 
 
-
-
-'하이' 하인ㄴㄴㄴ
 
 
 
